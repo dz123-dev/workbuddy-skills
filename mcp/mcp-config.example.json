@@ -1,0 +1,51 @@
+{
+  "mcpServers": {
+    "2bizbox": {
+      "type": "stdio",
+      "command": "<用户目录>\\.workbuddy\\binaries\\python\\envs\\default\\Scripts\\python.exe",
+      "args": [
+        "<用户目录>\\2bizbox-mcp\\server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    },
+    "windows-mcp": {
+      "type": "stdio",
+      "command": "<用户目录>\\WorkBuddy\\2026-12-22-10-07-12\\Windows-MCP\\.venv\\Scripts\\windows-mcp.exe",
+      "args": [
+        "serve"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "ANONYMIZED_TELEMETRY": "false"
+      }
+    },
+    "tia-portal": {
+      "type": "stdio",
+      "command": "<用户目录>\\tia-mcp\\runtime\\v21\\TiaMcpServer.exe",
+      "args": [
+        "--tia-major-version",
+        "21",
+        "--tia-portal-location",
+        "<TIA_Portal_V21>",
+        "--with-ui"
+      ]
+    },
+    "smart200": {
+      "type": "stdio",
+      "command": "<用户目录>\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+      "args": [
+        "<用户目录>\\WorkBuddy\\2026-12-26-15-26-21\\smart200-mcp\\run.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "SMART200_EXE": "<MicroWIN_SMART_V3>\\MWSmartV3.exe",
+        "SMART200_TEMPLATE": "<MicroWIN_SMART_V3>\\template.smartV3"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "server": "<ERP服务器IP>",
+  "port": "2025",
+  "system": "DEFAULT",
+  "user": "<用户名>",
+  "password": "<请填写本机密码>",
+  "java_exe": "<本机JRE路径>/bin/java.exe",
+  "erp_libs": "<本机ERP库路径>",
+  "timeout": 180
+}
